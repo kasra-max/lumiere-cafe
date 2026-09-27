@@ -1,0 +1,48 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "menu": "Menu",
+    "about": "À Propos",
+    "reserve": "Réserver",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Un Goût de Paris, Chaque Matin",
+    "subtitle": "Café artisanal, viennoiseries fraîches et la chaleur de la France",
+    "cta_menu": "Voir le Menu",
+    "cta_reserve": "Réserver une Table"
+  },
+  "about": {
+    "title": "Notre Histoire",
+    "subtitle": "Né à Paris, préparé avec passion"
+  },
+  "menu": {
+    "title": "Notre Menu",
+    "categories": {
+      "breakfast": "Petit-déjeuner",
+      "lunch": "Déjeuner",
+      "drinks": "Boissons",
+      "desserts": "Desserts"
+    }
+  },
+  "reserve": {
+    "title": "Réserver une Table",
+    "name": "Nom Complet",
+    "email": "Adresse Email",
+    "phone": "Numéro de Téléphone",
+    "date": "Date",
+    "time": "Heure",
+    "party": "Nombre de Personnes",
+    "special": "Demandes Spéciales",
+    "submit": "Réserver Maintenant",
+    "success": "Réservation confirmée! Vérifiez votre email.",
+    "error": "Une erreur s'est produite. Veuillez réessayer."
+  },
+  "contact": {
+    "title": "Nous Trouver",
+    "address": "12 Rue de Lumière, Paris",
+    "hours": "Lun–Dim: 8h00 – 22h00",
+    "message": "Envoyer un Message",
+    "send": "Envoyer"
+  }
+}

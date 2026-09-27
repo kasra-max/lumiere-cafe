@@ -1,0 +1,48 @@
+{
+  "nav": {
+    "home": "Home",
+    "menu": "Menu",
+    "about": "About",
+    "reserve": "Reserve",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "A Taste of Paris, Every Morning",
+    "subtitle": "Artisan coffee, freshly baked pastries, and the warmth of France",
+    "cta_menu": "View Menu",
+    "cta_reserve": "Reserve a Table"
+  },
+  "about": {
+    "title": "Our Story",
+    "subtitle": "Born in Paris, brewed with passion"
+  },
+  "menu": {
+    "title": "Our Menu",
+    "categories": {
+      "breakfast": "Breakfast",
+      "lunch": "Lunch",
+      "drinks": "Drinks",
+      "desserts": "Desserts"
+    }
+  },
+  "reserve": {
+    "title": "Reserve a Table",
+    "name": "Full Name",
+    "email": "Email Address",
+    "phone": "Phone Number",
+    "date": "Date",
+    "time": "Time",
+    "party": "Party Size",
+    "special": "Special Requests",
+    "submit": "Book Now",
+    "success": "Reservation confirmed! Check your email.",
+    "error": "Something went wrong. Please try again."
+  },
+  "contact": {
+    "title": "Find Us",
+    "address": "12 Rue de Lumière, Paris",
+    "hours": "Mon–Sun: 8:00 AM – 10:00 PM",
+    "message": "Send a Message",
+    "send": "Send Message"
+  }
+}
