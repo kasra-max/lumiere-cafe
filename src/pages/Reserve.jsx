@@ -38,7 +38,7 @@ const Reserve = () => {
         special_req: form.special,
       })
       setStatus('success')
-    } catch (err) {
+    } catch {
       setStatus('error')
     }
   }
@@ -53,14 +53,14 @@ const Reserve = () => {
           className="text-center max-w-md mx-auto px-4"
         >
           <div className="text-7xl mb-6">✅</div>
-          <h2 className="text-3xl font-bold text-[#f9f5ee] mb-4">Reservation Confirmed!</h2>
+          <h2 className="text-3xl font-bold text-[#f9f5ee] mb-4">{t('reserve.confirmed')}</h2>
           <p className="text-[#888888] mb-4">{t('reserve.success')}</p>
           <div className="bg-[#16213e] border border-[#c8a96e]/20 rounded-2xl p-6 text-left mb-8">
-            <p className="text-[#c8a96e] text-sm uppercase tracking-wider mb-3">Booking Details</p>
+            <p className="text-[#c8a96e] text-sm uppercase tracking-wider mb-3">{t('reserve.details')}</p>
             <div className="flex flex-col gap-2 text-sm">
               <p className="text-[#f9f5ee]">👤 {form.name}</p>
-              <p className="text-[#888888]">📅 {form.date} at {form.time}</p>
-              <p className="text-[#888888]">👥 {form.party} guests</p>
+              <p className="text-[#888888]">📅 {form.date} {t('reserve.at')} {form.time}</p>
+              <p className="text-[#888888]">👥 {t('reserve.guests', { count: Number(form.party) })}</p>
               <p className="text-[#888888]">✉️ {form.email}</p>
             </div>
           </div>
@@ -68,7 +68,7 @@ const Reserve = () => {
             onClick={() => { setStatus(null); setForm({ name: '', email: '', phone: '', date: '', time: '', party: '2', special: '' }) }}
             className="px-8 py-3 bg-[#c8a96e] text-[#1a1a2e] font-semibold rounded-full hover:bg-[#d4b97e] transition-all"
           >
-            Make Another Reservation
+            {t('reserve.another')}
           </button>
         </motion.div>
       </div>
@@ -86,7 +86,7 @@ const Reserve = () => {
           transition={{ duration: 0.6 }}
           className="text-center mb-12"
         >
-          <p className="text-[#c8a96e] text-sm uppercase tracking-[0.3em] mb-3">Join us</p>
+          <p className="text-[#c8a96e] text-sm uppercase tracking-[0.3em] mb-3">{t('reserve.eyebrow')}</p>
           <h1 className="text-4xl md:text-5xl font-bold text-[#f9f5ee] mb-4">{t('reserve.title')}</h1>
           <div className="w-16 h-0.5 bg-[#c8a96e] mx-auto" />
         </motion.div>
@@ -160,7 +160,7 @@ const Reserve = () => {
                 className="w-full bg-[#1a1a2e] border border-[#c8a96e]/20 rounded-xl px-4 py-3 text-[#f9f5ee] focus:outline-none focus:border-[#c8a96e] transition-colors"
               >
                 {[1,2,3,4,5,6,7,8].map(n => (
-                  <option key={n} value={n}>{n} {n === 1 ? 'person' : 'people'}</option>
+                  <option key={n} value={n}>{t('reserve.person', { count: n })}</option>
                 ))}
               </select>
             </div>
@@ -193,7 +193,7 @@ const Reserve = () => {
                 required
                 className="w-full bg-[#1a1a2e] border border-[#c8a96e]/20 rounded-xl px-4 py-3 text-[#f9f5ee] focus:outline-none focus:border-[#c8a96e] transition-colors"
               >
-                <option value="">Select time</option>
+                <option value="">{t('reserve.select_time')}</option>
                 {timeSlots.map(slot => (
                   <option key={slot} value={slot}>{slot}</option>
                 ))}
@@ -212,7 +212,7 @@ const Reserve = () => {
               value={form.special}
               onChange={handleChange}
               rows={4}
-              placeholder="Allergies, special occasions, seating preferences..."
+              placeholder={t('reserve.special_placeholder')}
               className="w-full bg-[#1a1a2e] border border-[#c8a96e]/20 rounded-xl px-4 py-3 text-[#f9f5ee] placeholder-[#555] focus:outline-none focus:border-[#c8a96e] transition-colors resize-none"
             />
           </div>
@@ -241,9 +241,9 @@ const Reserve = () => {
         {/* Info Cards */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mt-8">
           {[
-            { icon: '📍', title: 'Location', desc: '12 Rue de Lumière, Paris' },
-            { icon: '🕐', title: 'Hours', desc: 'Mon–Sun: 8:00 AM – 10:00 PM' },
-            { icon: '📞', title: 'Phone', desc: '+33 1 23 45 67 89' },
+            { icon: '📍', title: t('reserve.card_location'), desc: t('contact.address') },
+            { icon: '🕐', title: t('reserve.card_hours'), desc: t('contact.hours') },
+            { icon: '📞', title: t('reserve.card_phone'), desc: '+33 1 23 45 67 89' },
           ].map((card, i) => (
             <motion.div
               key={i}

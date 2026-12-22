@@ -4,6 +4,7 @@ import { AnimatePresence } from 'framer-motion'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
 import CustomCursor from './components/CustomCursor'
+import ChatWidget from './components/ChatWidget'
 
 const Home = lazy(() => import('./pages/Home'))
 const Menu = lazy(() => import('./pages/Menu'))
@@ -42,6 +43,7 @@ function App() {
           </main>
         </Suspense>
         <Footer />
+        <ChatWidget />
       </div>
     </BrowserRouter>
   )

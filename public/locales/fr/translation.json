@@ -36,7 +36,21 @@
     "special": "Demandes Spéciales",
     "submit": "Réserver Maintenant",
     "success": "Réservation confirmée! Vérifiez votre email.",
-    "error": "Une erreur s'est produite. Veuillez réessayer."
+    "error": "Une erreur s'est produite. Veuillez réessayer.",
+    "eyebrow": "Rejoignez-nous",
+    "confirmed": "Réservation confirmée !",
+    "details": "Détails de la réservation",
+    "at": "à",
+    "guests_one": "{{count}} personne",
+    "guests_other": "{{count}} personnes",
+    "person_one": "{{count}} personne",
+    "person_other": "{{count}} personnes",
+    "another": "Faire une autre réservation",
+    "select_time": "Choisir l’heure",
+    "special_placeholder": "Allergies, occasions spéciales, préférences de table...",
+    "card_location": "Adresse",
+    "card_hours": "Horaires",
+    "card_phone": "Téléphone"
   },
   "contact": {
     "title": "Nous Trouver",
@@ -44,5 +58,17 @@
     "hours": "Lun–Dim: 8h00 – 22h00",
     "message": "Envoyer un Message",
     "send": "Envoyer"
+  },
+  "chat": {
+    "title": "Assistant Lumière",
+    "subtitle": "Menu, horaires et réservations",
+    "greeting": "Bonjour ! Je peux vous renseigner sur notre menu, nos horaires ou une réservation. Que souhaitez-vous savoir ?",
+    "placeholder": "Écrivez votre message",
+    "send": "Envoyer",
+    "open": "Ouvrir le chat",
+    "close": "Fermer le chat",
+    "error": "L’assistant est indisponible pour le moment. Veuillez réessayer dans un instant.",
+    "lead_saved": "Vos coordonnées ont été transmises à notre équipe. Nous vous répondrons bientôt.",
+    "typing": "L’assistant écrit"
   }
 }
