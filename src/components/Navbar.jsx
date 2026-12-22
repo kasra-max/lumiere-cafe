@@ -72,7 +72,7 @@ const Navbar = () => {
               onClick={toggleLang}
               className="text-sm font-medium text-[#f9f5ee] hover:text-[#c8a96e] transition-colors border border-[#c8a96e]/30 hover:border-[#c8a96e] px-3 py-1 rounded-full"
             >
-              {i18n.language === 'en' ? '🇫🇷 FR' : '🇬🇧 EN'}
+              {i18n.language === 'en' ? 'FR' : 'EN'}
             </button>
           </div>
 
@@ -82,7 +82,7 @@ const Navbar = () => {
               onClick={toggleLang}
               className="text-sm text-[#f9f5ee] hover:text-[#c8a96e] transition-colors"
             >
-              {i18n.language === 'en' ? '🇫🇷' : '🇬🇧'}
+              {i18n.language === 'en' ? 'FR' : 'EN'}
             </button>
             <button
               onClick={() => setIsOpen(!isOpen)}
