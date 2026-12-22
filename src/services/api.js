@@ -1,7 +1,10 @@
 import axios from 'axios'
 
-const API_BASE = 'http://localhost:8000/api'
-
+const API_BASE = import.meta.env.VITE_API_URL ||
+  (import.meta.env.DEV
+    ? 'http://localhost:8000/api'
+    : 'https://lumiere-cafe-backend.onrender.com/api')
+    
 const api = axios.create({
   baseURL: API_BASE,
   headers: { 'Content-Type': 'application/json' }
